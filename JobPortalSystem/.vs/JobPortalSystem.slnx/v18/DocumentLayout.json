@@ -1,0 +1,295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\jobcatalogservice\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\jobcatalogservice\\common\\responseenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\common\\responseenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\jobcatalogservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\jobcatalogservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\identityservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|solutionrelative:identityservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\applicationservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\identityservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|solutionrelative:identityservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\identityservice\\common\\responseenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|solutionrelative:identityservice\\common\\responseenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\identityservice\\data\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A234FC94-AA51-A558-AC74-0D69EA0D971A}|IdentityService\\IdentityService.csproj|solutionrelative:identityservice\\data\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DDA886F-7022-E231-A5D2-8BDF0FBB44D6}|PaymentService\\PaymentService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\paymentservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7DDA886F-7022-E231-A5D2-8BDF0FBB44D6}|PaymentService\\PaymentService.csproj|solutionrelative:paymentservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\applicationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F465746A-A2E0-0013-6EA6-B03BA41B90F2}|AdminService\\AdminService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\adminservice\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F465746A-A2E0-0013-6EA6-B03BA41B90F2}|AdminService\\AdminService.csproj|solutionrelative:adminservice\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\applicationservice\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|c:\\users\\karan\\desktop\\jop portal\\jobportalsystem\\applicationservice\\common\\responseenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\common\\responseenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompaniesController.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\Controllers\\CompaniesController.cs",
+              "RelativeDocumentMoniker": "JobCatalogService\\Controllers\\CompaniesController.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\Controllers\\CompaniesController.cs",
+              "RelativeToolTip": "JobCatalogService\\Controllers\\CompaniesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:57:46.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResponseEnvelope.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\Common\\ResponseEnvelope.cs",
+              "RelativeDocumentMoniker": "JobCatalogService\\Common\\ResponseEnvelope.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\Common\\ResponseEnvelope.cs",
+              "RelativeToolTip": "JobCatalogService\\Common\\ResponseEnvelope.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:57:35.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApiGateway\\appsettings.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T17:58:12.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T17:58:03.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApplicationService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApplicationService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T17:57:10.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "JobCatalogService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "JobCatalogService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T17:56:09.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IdentityDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\Data\\IdentityDbContext.cs",
+              "RelativeDocumentMoniker": "IdentityService\\Data\\IdentityDbContext.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\Data\\IdentityDbContext.cs",
+              "RelativeToolTip": "IdentityService\\Data\\IdentityDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:05:09.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResponseEnvelope.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\Common\\ResponseEnvelope.cs",
+              "RelativeDocumentMoniker": "IdentityService\\Common\\ResponseEnvelope.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\Common\\ResponseEnvelope.cs",
+              "RelativeToolTip": "IdentityService\\Common\\ResponseEnvelope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:59:45.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "IdentityService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "IdentityService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-26T09:59:15.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\PaymentService\\appsettings.json",
+              "RelativeDocumentMoniker": "PaymentService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\PaymentService\\appsettings.json",
+              "RelativeToolTip": "PaymentService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T04:32:08.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\appsettings.json",
+              "RelativeDocumentMoniker": "IdentityService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\IdentityService\\appsettings.json",
+              "RelativeToolTip": "IdentityService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T04:31:35.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\appsettings.json",
+              "RelativeDocumentMoniker": "ApplicationService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\appsettings.json",
+              "RelativeToolTip": "ApplicationService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T04:31:05.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\appsettings.json",
+              "RelativeDocumentMoniker": "JobCatalogService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\JobCatalogService\\appsettings.json",
+              "RelativeToolTip": "JobCatalogService\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T04:30:24.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CorrelationIdMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\AdminService\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeDocumentMoniker": "AdminService\\Middleware\\CorrelationIdMiddleware.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\AdminService\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeToolTip": "AdminService\\Middleware\\CorrelationIdMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T16:52:43.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CorrelationIdMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Middleware\\CorrelationIdMiddleware.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeToolTip": "ApplicationService\\Middleware\\CorrelationIdMiddleware.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T16:52:13.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ResponseEnvelope.cs",
+              "DocumentMoniker": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\Common\\ResponseEnvelope.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Common\\ResponseEnvelope.cs",
+              "ToolTip": "C:\\Users\\Karan\\Desktop\\Jop Portal\\JobPortalSystem\\ApplicationService\\Common\\ResponseEnvelope.cs",
+              "RelativeToolTip": "ApplicationService\\Common\\ResponseEnvelope.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T16:52:02.943Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
